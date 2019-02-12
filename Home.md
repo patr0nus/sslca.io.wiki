@@ -1,7 +1,3 @@
-![Download on Microsoft Store](https://storebadge.azureedge.net/assets/en.png | width=200)
 
-![](https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png | width=100)
-
-![test](https://github.com/favicon.ico | width=48)
-
-Welcome to the Pym wiki!
+[<img alt="Download on Microsoft Store" src="https://storebadge.azureedge.net/assets/en.png" height="40">](https://localhost/)
+<img alt="Download on Mac App Store" src="https://linkmaker.itunes.apple.com/en-us/badge-lrg.svg?kind=desktopapp" height="40" />
